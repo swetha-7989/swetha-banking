@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transfer Money | Swetha Banking</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="nav">
+<a class="logo" href="index.html"><span>S</span> SWETHA <i>Banking</i></a>
+<nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a class="active" href="transfer.html">Transfer</a><a href="bills.html">Bills</a><a href="cards.html">Cards</a><a href="transactions.html">Transactions</a><a href="profile.html">Profile</a><a href="contact.html">Contact</a></nav>
+<a class="navbtn" href="login.html">Login</a></header>
+
+<main class="transfer-final">
+<section class="transfer-top">
+<div class="transfer-intro">
+<span class="eyebrow">SWETHA BANKING · MONEY TRANSFER</span>
+<h1>Send money<br><em>beautifully simple.</em></h1>
+<p>Enter the recipient, choose a method, review the details and complete the educational demo.</p>
+<div class="transfer-points"><span>✓ Secure</span><span>⚡ Fast</span><span>✓ Transparent</span></div>
+</div>
+<div class="transfer-gif-card">
+<img src="assets/mobile-to-mobile-transfer.gif" alt="Animated mobile to mobile money transfer">
+<div class="balance-chip"><small>TRANSFER STATUS</small><b>₹2,500</b><span>✓ SENT SECURELY</span></div>
+</div>
+</section>
+
+<section class="transfer-main">
+<aside>
+<span class="eyebrow">HOW IT WORKS</span><h2>Three easy steps.</h2>
+<div class="tstep"><b>01</b><div><strong>Recipient</strong><p>Enter the account details.</p></div></div>
+<div class="tstep"><b>02</b><div><strong>Amount</strong><p>Choose the amount and purpose.</p></div></div>
+<div class="tstep"><b>03</b><div><strong>Confirm</strong><p>Review before completing.</p></div></div>
+<div class="secure-note">🔒 <span><b>Demo protection</b><br>No real transaction is processed.</span></div>
+</aside>
+
+<div class="transfer-form-final">
+<div class="form-top"><div><span>STEP 1 OF 3</span><h2>Transfer details</h2></div><b>33%</b></div>
+<label>Recipient name<input id="recipient" placeholder="Enter recipient full name"></label>
+<label>Account number<input placeholder="Enter account number"></label>
+<div class="form-two"><label>Method<select><option>Bank Transfer</option><option>UPI</option><option>Internal Transfer</option></select></label><label>Purpose<select><option>Personal</option><option>Education</option><option>Shopping</option><option>Family</option></select></label></div>
+<label>Amount<div class="money-input"><span>₹</span><input id="amount" type="number" placeholder="0.00"></div></label>
+<button class="btn gold wide" onclick="transfer()">Review transfer →</button>
+</div>
+</section>
+
+<section class="transfer-bottom">
+<div class="bottom-image"><img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1800&q=95" alt="Card payment"></div>
+<div class="bottom-copy"><span class="eyebrow">A BETTER DIGITAL EXPERIENCE</span><h2>Everything important stays in view.</h2><p>Swetha Banking keeps the transfer journey focused, visual and easy to understand for first-time users.</p><div class="checks"><span>✓ Clear recipient details</span><span>✓ Simple amount entry</span><span>✓ Easy confirmation</span></div></div>
+</section>
+</main>
+<footer><a class="logo" href="index.html"><span>S</span> SWETHA <i>Banking</i></a><p>© 2026 Swetha Banking · Educational front-end project</p></footer>
+<script src="script.js"></script></body></html>

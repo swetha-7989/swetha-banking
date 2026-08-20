@@ -1,0 +1,6 @@
+function toast(m){let t=document.getElementById("toast");if(!t){t=document.createElement("div");t.id="toast";document.body.appendChild(t)}t.textContent=m;t.classList.add("show");clearTimeout(window.x);window.x=setTimeout(()=>t.classList.remove("show"),3000)}
+function login(){let a=document.getElementById("cid").value,b=document.getElementById("pwd").value;if(!a||!b){toast("Enter Customer ID and password.");return}toast("Demo login successful!");setTimeout(()=>location.href="dashboard.html",700)}
+function transfer(){let n=document.getElementById("recipient").value,a=Number(document.getElementById("amount").value);if(!n||a<=0){toast("Enter recipient and a valid amount.");return}toast("Transfer reviewed successfully in demo mode.")}
+function selectBill(x){document.getElementById("billname").textContent=x;toast(x+" selected.")}
+function bill(){let a=Number(document.getElementById("billamount").value);if(a<=0){toast("Enter a valid amount.");return}toast("Bill payment completed in demo mode.")}
+function filterTx(){let q=document.getElementById("search").value.toLowerCase();document.querySelectorAll("#txlist .tx").forEach(x=>x.style.display=x.innerText.toLowerCase().includes(q)?"flex":"none")}
